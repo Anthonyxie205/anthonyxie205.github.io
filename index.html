@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HANTING XIE</title>
+  <meta name="description" content="Concept art and environment studies by Hanting Xie. The Hidden Market, coastal landscapes and woodland scenes.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="HANTING XIE">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="harbour-1280.webp">
+  <link rel="icon" href="hx.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol viewBox="0 0 24 24" id="prev"><path d="M15.5 4.5 8 12l7.5 7.5"/></symbol>
+    <symbol viewBox="0 0 24 24" id="next"><path d="m8.5 4.5 7.5 7.5-7.5 7.5"/></symbol>
+    <symbol viewBox="0 0 24 24" id="expand"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></symbol>
+    <symbol viewBox="0 0 24 24" id="tiles"><path fill="currentColor" stroke="none" d="M2 2h8.4v8.4H2zm11.6 0H22v8.4h-8.4zM2 13.6h8.4V22H2zm11.6 0H22V22h-8.4z"/></symbol>
+    <symbol viewBox="0 0 24 24" id="single"><path d="M2.5 4h19v16h-19z"/></symbol>
+    <symbol viewBox="0 0 24 24" id="close"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+  </svg>
+  <header>
+    <h1><a href="#work">HANTING XIE</a></h1>
+    <nav aria-label="Main">
+      <a id="home" href="#work" aria-current="page">WORK</a>
+      <a id="bio" href="#about">ABOUT</a>
+      <button id="mode" aria-label="Show grid" title="Show grid"><svg><use href="#tiles"/></svg></button>
+    </nav>
+  </header>
+  <main id="work">
+    <section class="market" aria-labelledby="title">
+      <button class="stage frame" aria-label="View complete artwork">
+        <img src="harbour-1920.webp" srcset="harbour-640.webp 640w, harbour-1280.webp 1280w, harbour-1920.webp 1920w" sizes="94vw" alt="A lantern-lit floating market below a cliff at twilight" width="1920" height="1080" fetchpriority="high" draggable="false">
+      </button>
+      <div class="caption">
+        <h2 id="title">The Hidden Market</h2>
+        <div class="controls">
+          <span class="count" aria-live="polite"><b>01</b><span>/</span>05</span>
+          <button data-step="-1" aria-label="Previous artwork"><svg><use href="#prev"/></svg></button>
+          <button data-step="1" aria-label="Next artwork"><svg><use href="#next"/></svg></button>
+          <button id="expand-image" aria-label="Open full view" title="Full view"><svg><use href="#expand"/></svg></button>
+        </div>
+      </div>
+      <div class="filmstrip" role="group" aria-label="The Hidden Market">
+        <button class="frame" data-art="harbour" aria-current="true"><img src="harbour-640.webp" alt="A lantern-lit floating market below a cliff at twilight"></button>
+        <button class="frame" data-art="overview"><img src="overview-640.webp" alt="World overview of the floating market and its piers"></button>
+        <button class="frame" data-art="dusk"><img src="dusk-640.webp" alt="The market rooftops at nightfall"></button>
+        <button class="frame" data-art="rain"><img src="rain-640.webp" alt="Two people meeting beside a boat in the rain"></button>
+        <button class="frame" data-art="lanes"><img src="lanes-640.webp" alt="A narrow walkway between the market stalls"></button>
+      </div>
+    </section>
+    <section class="studies" aria-labelledby="studies-title">
+      <h2 id="studies-title">Environment Studies</h2>
+      <div class="pair">
+        <button data-art="coast"><img loading="lazy" src="coast-640.webp" srcset="coast-640.webp 640w, coast-1280.webp 1280w" sizes="(max-width:640px) 94vw, 29vw" width="1359" height="1694" alt="Figures on a sunlit coastal path above sea stacks"></button>
+        <button data-art="grove"><img loading="lazy" src="grove-1280.webp" srcset="grove-640.webp 640w, grove-1280.webp 1280w, grove-1920.webp 1920w" sizes="(max-width:640px) 94vw, 64vw" width="1920" height="1080" alt="Timber supports and figures in a sunlit grove"></button>
+      </div>
+    </section>
+    <footer><span>© HANTING XIE</span><a href="#work">Back to top</a></footer>
+  </main>
+  <main id="about" aria-label="About" hidden></main>
+  <dialog aria-label="Artwork viewer">
+    <div class="canvas"><img alt="" draggable="false"></div>
+    <button id="dismiss" autofocus aria-label="Close full view"><svg><use href="#close"/></svg></button>
+    <div class="viewer-controls">
+      <button data-step="-1" aria-label="Previous image"><svg><use href="#prev"/></svg></button>
+      <span class="count" aria-live="polite"><b>01</b><span>/</span>07</span>
+      <button data-step="1" aria-label="Next image"><svg><use href="#next"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
+
